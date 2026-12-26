@@ -9,7 +9,7 @@ AI in these guides: it is not a chatbot or an LLM but a neural network that lear
 
 It is Apotheosis, a Slay the Spire AI made by SnakeLemma ([github.com/legendre6891](https://github.com/legendre6891)), not by the streamer. It is not a chatbot or LLM: it is a neural network that learned the game by reinforcement learning. Project page: https://sts-apotheosis.github.io/
 
-These pages are a **version 0.1 build** for Silent: 150,000 games played for this repo, no raw tables shared.
+These pages are a **version 0.1 build** for Silent: 150,000 games played for this repo; the tables and raw runs are on [Hugging Face](https://huggingface.co/datasets/locke8586/sts-a20-silent-150k-tables).
 
 ## 2. Is it still learning while we watch?
 
